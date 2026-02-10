@@ -1,0 +1,16 @@
+name: Learning GitHub Actions
+run-name: Hello World Script
+
+on: [push]
+
+jobs:
+    
+    hello-world:
+      runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+        
+      - name: Correr Script:
+        uses: node script.js
